@@ -2,7 +2,7 @@
 
 Forward deployed engineer in AI, based in Hyderabad. I sit with the operation, ship the system, and stay until people use it.
 
-Now: Lead Analyst, Gen-AI, Finance Business Analytics at Cigna Group. Previously Senior AI Engineer at Tata Consultancy Services.
+Now: FDE, Gen-AI, Finance Business Analytics at Cigna Group. Previously Senior AI Engineer at Tata Consultancy Services.
 
 [Portfolio](https://prajapatmk01.github.io/rudhviyom-portfolio/) · [LinkedIn](https://www.linkedin.com/in/prajapatmk/) · [X](https://x.com/AIexperto)
 
